@@ -3,6 +3,10 @@
 
 # Inserts a blank line between shell prompts
 add_newline = false
+format = """
+${env_var.ZMX_SESSION}\
+$all
+"""
 
 # Replace the "❯" symbol in the prompt with "➜"
 [character] # The name of the module we are configuring is "character"
@@ -40,6 +44,12 @@ min_time_to_notify = 120_000
 truncation_length = 3
 truncate_to_repo = false
 truncation_symbol = ".../"
+
+[env_var.ZMX_SESSION]
+symbol = " "
+format = "[$symbol$env_value]($style) "
+description = "zmx session name"
+style = "bold purple"
 
 [git_branch]
 format = "on [$symbol$branch(:$remote_branch)]($style) "
