@@ -17,6 +17,7 @@ cd "$(git rev-parse --show-toplevel)"
 # =========================================================
 mkdir -p ~/.config/fish
 ln -sf "$(pwd)/dotfiles/fish/config.fish" ~/.config/fish/config.fish
+ln -sf "$(pwd)/dotfiles/fish/functions/zmx-select.fish" ~/.config/fish/functions/zmx-select.fish
 ln -sf "$(pwd)/dotfiles/starship/starship.toml" ~/.config/starship.toml
 ln -sf "$(pwd)/dotfiles/tmux.conf" ~/.tmux.conf
 
