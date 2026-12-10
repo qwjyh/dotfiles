@@ -1,17 +1,17 @@
 [[plugin.deps]]
 use = "yazi-rs/plugins:git"
-rev = "044c3cc"
-hash = "5bb0bfab901d3601c370eafdd66edd31"
+rev = "bebf713"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
 
 [[plugin.deps]]
 use = "yazi-rs/plugins:types"
-rev = "044c3cc"
-hash = "ff056b5acd05d915dc3a3936cb0cfd3e"
+rev = "bebf713"
+hash = "d368d5a6a72657e1c0e7ee7340dcea8c"
 
 [[plugin.deps]]
 use = "qwjyh/relative-path"
-rev = "87dcc68"
-hash = "7a423e9b7e89803105442878eb0fe242"
+rev = "53a5c68"
+hash = "44a691a2da3af0e4305ad53b3128897c"
 
 [flavor]
 deps = []
