@@ -64,8 +64,10 @@ curl -o ~/.julia/config/catppuccin.jl https://raw.githubusercontent.com/catppucc
 mkdir -p ~/.config/lf
 ln -sf "$(pwd)/dotfiles/lf/lfrc" ~/.config/lf/lfrc
 
-mkdir -p ~/.config/bat
-ln -sf "$(pwd)/dotfiles/bat/config" "$(bat --config-file)"
+if command -v bat; then
+    mkdir -p ~/.config/bat
+    ln -sf "$(pwd)/dotfiles/bat/config" "$(bat --config-file)"
+fi
 
 mkdir -p ~/.config/yazi/
 ln -sf "$(pwd)/dotfiles/yazi/init.lua" ~/.config/yazi/init.lua
