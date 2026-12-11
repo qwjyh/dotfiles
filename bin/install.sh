@@ -23,6 +23,11 @@ ln -sf "$(pwd)/dotfiles/fish/functions/zmx-select.fish" "$config_dir"/fish/funct
 ln -sf "$(pwd)/dotfiles/starship/starship.toml" "$config_dir"/starship.toml
 ln -sf "$(pwd)/dotfiles/tmux.conf" ~/.tmux.conf
 
+[ -f ~/.bashrc -a ! -h ~/.bashrc ] && mv ~/.bashrc{,.orig}
+[ -f ~/.bash_profile -a ! -h ~/.bash_profile ] && mv ~/.bash_profile{,.orig}
+ln -sf "$(pwd)/dotfiles/bash/bashrc" ~/.bashrc
+ln -sf "$(pwd)/dotfiles/bash/bash_profile" ~/.bash_profile
+
 # ln -s $(pwd)/dotfiles/neovim "$config_dir"/nvim
 mkdir -p "$config_dir"/nvim
 ln -sf "$(pwd)/dotfiles/neovim/init.lua" "$config_dir"/nvim/init.lua

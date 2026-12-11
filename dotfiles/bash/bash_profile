@@ -1,0 +1,10 @@
+# bash_profile
+#
+# Loaded from login shell (e.g. via `login`, ssh)
+# Loads `bashrc`
+
+if [ -f ~/.bashrc ]; then
+    . ~/.bashrc
+fi
+
+# vim: set ft=bash:
