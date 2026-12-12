@@ -97,7 +97,7 @@ require('lazy').setup({
     },
     {
         'kdheepak/cmp-latex-symbols', -- latex math
-        ft = { 'julia', 'typst', 'org', 'markdown' },
+        ft = { 'julia', 'typst', 'org', 'markdown', 'TelescopePrompt' },
     },
     {
         "nvim-treesitter/nvim-treesitter",
